@@ -11,16 +11,16 @@
 		"test": "vitest run"
 	},
 	"devDependencies": {
-		"@types/react": "19.3.0",
+		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
-		"@vitejs/plugin-react": "6.2.1",
+		"@vitejs/plugin-react": "6.3.1",
 		"typescript": "7.0.2",
-		"vite": "8.3.6",
-		"vitest": "5.0.5"
+		"vite": "8.4.2",
+		"vitest": "5.1.2"
 	},
 	"dependencies": {
 		"@wonderhoy-labs/template": "workspace:*",
-		"@fontsource-variable/roboto-flex": "5.3.0",
+		"@fontsource-variable/roboto-flex": "5.3.2",
 		"@mdui/icons": "1.0.4",
 		"mdui": "2.1.5",
 		"react": "19.3.1",
